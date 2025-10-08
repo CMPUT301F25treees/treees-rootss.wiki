@@ -1,4 +1,4 @@
-### 7th October:
+### 7th October
 
 We were introduced to our project manager (Harshit). He cleared up what the project requirments are, and what we are expected to do. A recommendation he gave us is to add a unique twist that will set us apart from other projects, with the intent to lighten up our final presentation (don't wanna be like every other app). The twist shouldn't be a large feature, something like a UI change would be plenty. We were advised to keep our deliverables managable, as not meeting them will hinder our grade (don't bite off more than we can chew). Told us that we had to make CRC cards down the road, not a main focus for the next meeting.
 
@@ -10,4 +10,4 @@ Deliverables for next meeting:
  - UI mockup (design of our app)
 
 ***
-### 14th October:
+### 14th October
