@@ -1,4 +1,4 @@
-### 7th October
+## 7th October
 
 We were introduced to our project manager (Harshit). He cleared up the project requirments, and what we are expected to do. A recommendation he gave us is to add a unique twist that will set us apart from other projects, with the intent to lighten up our final presentation (don't wanna be like every other app). The twist shouldn't be a large feature, something like a UI change would be plenty. We were advised to keep our deliverables managable, as not meeting them will hinder our grade (don't bite off more than we can chew). Told us that we had to make CRC cards down the road, not a main focus for the next meeting.
 
@@ -10,7 +10,7 @@ Deliverables for next meeting:
  - UI mockup (design of our app)
 
 ***
-### 11 October
+## 11 October
 We had a discord call meeting to discuss the UI design for the lottery app. Here are the general ideas that we came up with in terms of UI functionality:
 - Popup box appears when an event is clicked (eg in image 2) where a brief dialouge box appears displaying info for the event -> button on the popup to redirect to the signup page (full page with event details + back button (redirect back to the events screen)
 - Need a login/signup with user auth (possible OAuth0) screen tied to the landing page
@@ -41,23 +41,26 @@ Bottom Toolbar is persistent across views:
 - Disappear when scrolling (Tentative)
 
 ***
-### October 13 ###
+## October 13
 
 Our group continued developing the UI mockup and refining the story flow for the lottery app. Each member contributed ideas and perspectives to enhance the overall design and user experience. We decided on the Dodo bird as the central creative theme of the app. 
 
-## UI Flow: ##
+UI Flow:
 - Start Screen → Login → Home Screen → Event Screen
 - Start Screen → Register → Home Screen → Event Screen
 
-## Planned Functionalities: ##
+Planned Functionalities:
 - Event filtering
 - Search functionality
 - Rating feature for event hosts
 
-## Additional Notes: ##
+Additional Notes:
 - Ensure proper layout constraints so all event information fits within the screen dimensions.
 - Ensure that events are closed after the deadline is reached
 - Event data is preserved though so user's know what event's they were enrolled in
 - Ensure waiting list feature is implemented for each event
 - Discuss the privileges that admin and organizers have
 - We went over the scenarios and added the functionality for the stories
+
+***
+## October 14
