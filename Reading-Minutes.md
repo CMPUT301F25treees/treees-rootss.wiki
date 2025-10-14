@@ -43,7 +43,7 @@ Bottom Toolbar is persistent across views:
 ***
 ### October 13 ###
 
-## Our group continued developing the UI mockup and refining the story flow for the lottery app. Each member contributed ideas and perspectives to enhance the overall design and user experience. We decided on the Dodo bird as the central creative theme of the app. ##
+Our group continued developing the UI mockup and refining the story flow for the lottery app. Each member contributed ideas and perspectives to enhance the overall design and user experience. We decided on the Dodo bird as the central creative theme of the app. 
 
 ## UI Flow: ##
 - Start Screen → Login → Home Screen → Event Screen
