@@ -64,3 +64,15 @@ Additional Notes:
 
 ***
 ## October 14
+
+We went over how issues should be completed.
+We need to do story points based on 1-7 where 7 is the longest amount of time it will take a(few days) and 1 is smallest amount (few hours)
+And use the same number system to order by risk, 7 (the most) - 1 (the least)
+We asked about the submission of our storyboard; we just need to have a screenshot uploaded
+Make the CRC cards in GITHUB.
+Make sure that when we make our UI don't make it too complicated or we will have to change the UI mockups later on.
+Go through user studies first and check requirements that users have -> then we will know what should be on the UI
+On our login screen we can have user/admin and then admin goes to a seperate screen (if we decide that is how we want the app flow to work).
+Admin doesn't need to have user functions -> it doesn't make sense for it to (the point of the app is to remove bias) and it's not required
+Possibly do lottery maps IRL -> it shows you what event is going on as pins on a map
+QR Code scanner should be within the app not a redirection to a seperate app.
