@@ -76,3 +76,14 @@ On our login screen we can have user/admin and then admin goes to a seperate scr
 Admin doesn't need to have user functions -> it doesn't make sense for it to (the point of the app is to remove bias) and it's not required
 Possibly do lottery maps IRL -> it shows you what event is going on as pins on a map
 QR Code scanner should be within the app not a redirection to a seperate app.
+
+***
+## October 19
+
+We got on a call together to finish going over the user stories. They were all given a rank and risk according to the guidelines provided by our TA. After that was completed we finished up the UI for our application. Our UI now shows states and features that meet all the requirements and user stories in the problem description. All that is left is to adjust the UI images into the mockups and storyboarding, then the CRC cards. 
+
+What we planned moving forward:
+- Turn user stories into GitHub issues
+- Have a few people working on the CRC cards
+- Have one person work on the UI mockup
+- Have one-two people working on the Storyboard
