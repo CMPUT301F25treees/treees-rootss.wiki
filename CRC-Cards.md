@@ -1,3 +1,4 @@
+## App
 <table>
   <thead>
     <tr>
@@ -24,8 +25,7 @@
   </tbody>
 </table>
 
-<br>
-
+## Users
 <table>
   <thead>
     <tr>
@@ -44,8 +44,7 @@
   </tbody>
 </table>
 
-<br>
-
+## Entrants
 <table>
   <thead>
     <tr>
@@ -74,8 +73,7 @@
   </tbody>
 </table>
 
-<br>
-
+## Organizer
 <table>
   <thead>
     <tr>
@@ -104,8 +102,7 @@
   </tbody>
 </table>
 
-<br>
-
+## Admin
 <table>
   <thead>
     <tr>
@@ -133,8 +130,7 @@
   </tbody>
 </table>
 
-<br>
-
+## Organizer
 <table>
   <thead>
     <tr>
@@ -163,8 +159,7 @@
   </tbody>
 </table>
 
-<br>
-
+## Admin
 <table>
   <thead>
     <tr>
@@ -191,8 +186,7 @@
   </tbody>
 </table>
 
-<br>
-
+## Register
 <table>
   <thead>
     <tr>
@@ -215,8 +209,7 @@
   </tbody>
 </table>
 
-<br>
-
+## Login
 <table>
   <thead>
     <tr>
@@ -240,8 +233,7 @@
   </tbody>
 </table>
 
-<br>
-
+## Event
 <table>
   <thead>
     <tr>
@@ -265,8 +257,7 @@
   </tbody>
 </table>
 
-<br>
-
+## Map
 <table>
   <thead>
     <tr>
@@ -294,8 +285,7 @@
   </tbody>
 </table>
 
-<br>
-
+## Notification
 <table>
   <thead>
     <tr>
