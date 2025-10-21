@@ -11,3 +11,8 @@
 | 5 | Jonathan Pu | yongmin1 | [@jonpu27](https://github.com/jonpu27) |
 | 6 | Jaime Patel | jpatel3 | [@jpatel2218](https://github.com/jpatel2218) |
 
+## CRC Cards
+[View CRC Cards](https://github.com/CMPUT301F25treees/treees-rootss/wiki/CRC-Cards)  
+
+## Meeting Minutes
+[View Meeting Minutes](https://github.com/CMPUT301F25treees/treees-rootss/wiki/Reading-Minutes)  
