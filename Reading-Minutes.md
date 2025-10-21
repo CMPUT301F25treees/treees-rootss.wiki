@@ -87,3 +87,10 @@ What we planned moving forward:
 - Have a few people working on the CRC cards
 - Have one person work on the UI mockup
 - Have one-two people working on the Storyboard
+
+***
+## October 20
+
+We got on a call together to finish up the CRC cards, storyboard, and mockup. The CRC cards were updated to the github, along with the storyboard and the mockup. For CRC cards we discuss adding additional classes to represent each fragment (as seen in our labs), this was implemented. The storyboard and mockup were made from taking from the raw drawing scheme made earlier. Everything for project part 2 is not completed.
+
+This marks the end of the preparation of the project/app, and from this we will be going into developing the actual app; taking the preparation documents and creating code to represent it.
