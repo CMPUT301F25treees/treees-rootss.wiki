@@ -1,7 +1,7 @@
 <table>
   <thead>
     <tr>
-      <th colspan="2" align="center">Class: <code>App</code></th>
+      <th colspan="2" align="center">Class: App</th>
     </tr>
     <tr>
       <th><b>Responsibility</b></th>
@@ -29,7 +29,7 @@
 <table>
   <thead>
     <tr>
-      <th colspan="2" align="center">Interface: <code>Users</code></th>
+      <th colspan="2" align="center">Interface: Users</th>
     </tr>
     <tr>
       <th><b>Responsibility</b></th>
@@ -49,7 +49,7 @@
 <table>
   <thead>
     <tr>
-      <th colspan="2" align="center">Class: <code>Entrants</code></th>
+      <th colspan="2" align="center">Class: Entrants</th>
     </tr>
     <tr>
       <th><b>Responsibility</b></th>
@@ -79,7 +79,7 @@
 <table>
   <thead>
     <tr>
-      <th colspan="2" align="center">Class: <code>Organizer</code></th>
+      <th colspan="2" align="center">Class: Organizer</th>
     </tr>
     <tr>
       <th><b>Responsibility</b></th>
@@ -109,7 +109,7 @@
 <table>
   <thead>
     <tr>
-      <th colspan="2" align="center">Class: <code>Admin</code></th>
+      <th colspan="2" align="center">Class: Admin</th>
     </tr>
     <tr>
       <th><b>Responsibility</b></th>
