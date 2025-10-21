@@ -1,1 +1,13 @@
-Welcome to the treees-rootss wiki!
+# Event Lottery System - Team treees - Wiki
+
+## Team
+
+| # | Name | CCID | GitHub |
+|:-:|------|------|--------|
+| 1 | Ishaan Ratanshi | iratansh | [@iratanshi](https://github.com/iratanshi) |
+| 2 | Jugtoj Sidhu | jugtoj | [@jugtoj-sidhu](https://github.com/jugtoj-sidhu) |
+| 3 | Humza Aziz | haziz | [@haziz05](https://github.com/haziz05) |
+| 4 | Ikhlaas Ackbar | ackbar | [@IkhlaasAckbar](https://github.com/IkhlaasAckbar) |
+| 5 | Jonathan Pu | yongmin1 | [@jonpu27](https://github.com/jonpu27) |
+| 6 | Jaime Patel | jpatel3 | [@jpatel2218](https://github.com/jpatel2218) |
+
