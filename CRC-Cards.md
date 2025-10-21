@@ -12,34 +12,21 @@
   <tbody>
     <tr>
       <td>
-        - Stores and receives data of users, administrators and organizers<br>
+        - Stores and receives data of Entrants, administrators, organizers and events<br>
         - Renders UI
       </td>
       <td>
         - Organizer<br>
         - Admin<br>
+        - Events<br>
         - Entrants<br>
-        - Events
+        - Register<br>
+        - Login<br>
+        - Map<br>
+        - Notifications<br>
+        - QR Code<br>
+        - Logs
       </td>
-    </tr>
-  </tbody>
-</table>
-
-## Users
-<table>
-  <thead>
-    <tr>
-      <th colspan="2" align="center">Interface: Users</th>
-    </tr>
-    <tr>
-      <th><b>Responsibility</b></th>
-      <th><b>Collaboration</b></th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>- Enforce User information</td>
-      <td>- Admin<br>- Entrants<br>- Organizers</td>
     </tr>
   </tbody>
 </table>
@@ -58,73 +45,18 @@
   <tbody>
     <tr>
       <td>
-        - Stores user information<br>
-        - Enrols and leave events (first through watchlist)<br>
+        - Stores Entrants information<br>
+        - Enrols and leave events<br>
         - Rates organizers<br>
         - Receives notifications from Organizer
       </td>
       <td>
         - Organizer<br>
         - Admin<br>
-        - Watchlist<br>
-        - Notification
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-## Organizer
-<table>
-  <thead>
-    <tr>
-      <th colspan="2" align="center">Class: Organizer</th>
-    </tr>
-    <tr>
-      <th><b>Responsibility</b></th>
-      <th><b>Collaboration</b></th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>
-        - Create, edit, and delete Events<br>
-        - Cancel, and invite Entrants to Events<br>
-        - Send notifications to Entrants
-      </td>
-      <td>
-        - Entrants<br>
-        - Events<br>
-        - Database<br>
         - Notification<br>
-        - Watchlist
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-## Admin
-<table>
-  <thead>
-    <tr>
-      <th colspan="2" align="center">Class: Admin</th>
-    </tr>
-    <tr>
-      <th><b>Responsibility</b></th>
-      <th><b>Collaboration</b></th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>
-        - Remove events, profiles (Entrants and organizers)<br>
-        - Remove images that violate app policy<br>
-        - Browse all events, profiles<br>
-        - Review logs of all notifications
-      </td>
-      <td>
-        - Entrants<br>
-        - Organizer<br>
-        - App
+        - App<br>
+        - Login<br>
+        - Register
       </td>
     </tr>
   </tbody>
@@ -152,8 +84,9 @@
         - Entrants<br>
         - Events<br>
         - Notifications<br>
-        - Database<br>
-        - Watchlist
+        - App<br>
+        - Login<br>
+        - Register
       </td>
     </tr>
   </tbody>
@@ -180,7 +113,9 @@
       <td>
         - Entrants<br>
         - Organizer<br>
-        - App
+        - App<br>
+        - Logs<br>
+        - Login
       </td>
     </tr>
   </tbody>
@@ -222,7 +157,9 @@
   </thead>
   <tbody>
     <tr>
-      <td> - Enables app Entrants to access the app </td>
+      <td>
+        - Enables app Entrants to login to the app
+      </td>
       <td>
         - Entrants<br>
         - Admin<br>
@@ -246,7 +183,7 @@
   </thead>
   <tbody>
     <tr>
-      <td> - Store event details </td>
+      <td> - Store event details including past events </td>
       <td>
         - Organizer<br>
         - Entrants<br>
@@ -271,15 +208,13 @@
   <tbody>
     <tr>
       <td>
-        - Convert all lists of Entrants into map form<br>
-        - Allow Entrants to view location of Entrants
+        - Display the location of the entrants in an event on a map
       </td>
       <td>
         - App<br>
         - Entrants<br>
         - Organizer<br>
-        - Admin<br>
-        - Watchlist
+        - Admin
       </td>
     </tr>
   </tbody>
@@ -302,9 +237,56 @@
       <td>
         - Entrants<br>
         - Organizers<br>
-        - Admin
+        - Admin<br>
+        - App
       </td>
     </tr>
   </tbody>
 </table>
 
+## QR Code
+<table>
+  <thead>
+    <tr>
+      <th colspan="2" align="center">Class: QR Code</th>
+    </tr>
+    <tr>
+      <th><b>Responsibility</b></th>
+      <th><b>Collaboration</b></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td> - Store QR code for an event after successful creation of an event </td>
+      <td>
+        - Entrants<br>
+        - Organizers<br>
+        - App
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+## Logs
+<table>
+  <thead>
+    <tr>
+      <th colspan="2" align="center">Class: Logs</th>
+    </tr>
+    <tr>
+      <th><b>Responsibility</b></th>
+      <th><b>Collaboration</b></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td> - Store all notifications </td>
+      <td>
+        - Admin<br>
+        - App<br>
+        - Notification<br>
+        - Organizers
+      </td>
+    </tr>
+  </tbody>
+</table>
