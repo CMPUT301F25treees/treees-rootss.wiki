@@ -132,3 +132,189 @@
     </tr>
   </tbody>
 </table>
+
+<hr>
+
+<table>
+  <thead>
+    <tr>
+      <th colspan="2" align="center">Class: Organizer</th>
+    </tr>
+    <tr>
+      <th><b>Responsibility</b></th>
+      <th><b>Collaboration</b></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        - Create, edit, and delete Events<br>
+        - Cancel, and invite Entrants to Events<br>
+        - Send notifications to Entrants
+      </td>
+      <td>
+        - Entrants<br>
+        - Events<br>
+        - Notifications<br>
+        - Database<br>
+        - Watchlist
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<hr>
+
+<table>
+  <thead>
+    <tr>
+      <th colspan="2" align="center">Class: Admin</th>
+    </tr>
+    <tr>
+      <th><b>Responsibility</b></th>
+      <th><b>Collaboration</b></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        - Remove events, profiles (Entrants and organizers), images that violate app policy<br>
+        - Browse all events, profiles<br>
+        - Review logs of all notifications
+      </td>
+      <td>
+        - Entrants<br>
+        - Organizer<br>
+        - App
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<hr>
+
+<table>
+  <thead>
+    <tr>
+      <th colspan="2" align="center">Class: Register</th>
+    </tr>
+    <tr>
+      <th><b>Responsibility</b></th>
+      <th><b>Collaboration</b></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td> - Enables app Entrants and organizers to sign up to the app </td>
+      <td>
+        - Entrants<br>
+        - Organizer<br>
+        - App
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<hr>
+
+<table>
+  <thead>
+    <tr>
+      <th colspan="2" align="center">Class: Login</th>
+    </tr>
+    <tr>
+      <th><b>Responsibility</b></th>
+      <th><b>Collaboration</b></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td> - Enables app Entrants to access the app </td>
+      <td>
+        - Entrants<br>
+        - Admin<br>
+        - Organizers<br>
+        - App
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<hr>
+
+<table>
+  <thead>
+    <tr>
+      <th colspan="2" align="center">Class: Event</th>
+    </tr>
+    <tr>
+      <th><b>Responsibility</b></th>
+      <th><b>Collaboration</b></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td> - Store event details </td>
+      <td>
+        - Organizer<br>
+        - Entrants<br>
+        - Admin<br>
+        - App
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<hr>
+
+<table>
+  <thead>
+    <tr>
+      <th colspan="2" align="center">Class: Map</th>
+    </tr>
+    <tr>
+      <th><b>Responsibility</b></th>
+      <th><b>Collaboration</b></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        - Convert all lists of Entrants into map form<br>
+        - Allow Entrants to view location of Entrants
+      </td>
+      <td>
+        - App<br>
+        - Entrants<br>
+        - Organizer<br>
+        - Admin<br>
+        - Watchlist
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<hr>
+
+<table>
+  <thead>
+    <tr>
+      <th colspan="2" align="center">Class: Notification</th>
+    </tr>
+    <tr>
+      <th><b>Responsibility</b></th>
+      <th><b>Collaboration</b></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td> - Store notification messages </td>
+      <td>
+        - Entrants<br>
+        - Organizers<br>
+        - Admin
+      </td>
+    </tr>
+  </tbody>
+</table>
+
