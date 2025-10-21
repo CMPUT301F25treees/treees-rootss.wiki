@@ -24,8 +24,6 @@
   </tbody>
 </table>
 
-<hr>
-
 <table>
   <thead>
     <tr>
@@ -43,8 +41,6 @@
     </tr>
   </tbody>
 </table>
-
-<hr>
 
 <table>
   <thead>
@@ -74,8 +70,6 @@
   </tbody>
 </table>
 
-<hr>
-
 <table>
   <thead>
     <tr>
@@ -104,8 +98,6 @@
   </tbody>
 </table>
 
-<hr>
-
 <table>
   <thead>
     <tr>
@@ -132,8 +124,6 @@
     </tr>
   </tbody>
 </table>
-
-<hr>
 
 <table>
   <thead>
@@ -163,8 +153,6 @@
   </tbody>
 </table>
 
-<hr>
-
 <table>
   <thead>
     <tr>
@@ -191,8 +179,6 @@
   </tbody>
 </table>
 
-<hr>
-
 <table>
   <thead>
     <tr>
@@ -214,8 +200,6 @@
     </tr>
   </tbody>
 </table>
-
-<hr>
 
 <table>
   <thead>
@@ -240,8 +224,6 @@
   </tbody>
 </table>
 
-<hr>
-
 <table>
   <thead>
     <tr>
@@ -264,8 +246,6 @@
     </tr>
   </tbody>
 </table>
-
-<hr>
 
 <table>
   <thead>
@@ -293,8 +273,6 @@
     </tr>
   </tbody>
 </table>
-
-<hr>
 
 <table>
   <thead>
