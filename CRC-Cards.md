@@ -6,7 +6,7 @@
     </tr>
     <tr>
       <th><b>Responsibility</b></th>
-      <th><b>Collaboration</b></th>
+      <th><b>Collaborators</b></th>
     </tr>
   </thead>
   <tbody>
@@ -39,7 +39,7 @@
     </tr>
     <tr>
       <th><b>Responsibility</b></th>
-      <th><b>Collaboration</b></th>
+      <th><b>Collaborators</b></th>
     </tr>
   </thead>
   <tbody>
@@ -70,7 +70,7 @@
     </tr>
     <tr>
       <th><b>Responsibility</b></th>
-      <th><b>Collaboration</b></th>
+      <th><b>Collaborators</b></th>
     </tr>
   </thead>
   <tbody>
@@ -100,7 +100,7 @@
     </tr>
     <tr>
       <th><b>Responsibility</b></th>
-      <th><b>Collaboration</b></th>
+      <th><b>Collaborators</b></th>
     </tr>
   </thead>
   <tbody>
@@ -129,7 +129,7 @@
     </tr>
     <tr>
       <th><b>Responsibility</b></th>
-      <th><b>Collaboration</b></th>
+      <th><b>Collaborators</b></th>
     </tr>
   </thead>
   <tbody>
@@ -152,7 +152,7 @@
     </tr>
     <tr>
       <th><b>Responsibility</b></th>
-      <th><b>Collaboration</b></th>
+      <th><b>Collaborators</b></th>
     </tr>
   </thead>
   <tbody>
@@ -178,7 +178,7 @@
     </tr>
     <tr>
       <th><b>Responsibility</b></th>
-      <th><b>Collaboration</b></th>
+      <th><b>Collaborators</b></th>
     </tr>
   </thead>
   <tbody>
@@ -202,7 +202,7 @@
     </tr>
     <tr>
       <th><b>Responsibility</b></th>
-      <th><b>Collaboration</b></th>
+      <th><b>Collaborators</b></th>
     </tr>
   </thead>
   <tbody>
@@ -228,7 +228,7 @@
     </tr>
     <tr>
       <th><b>Responsibility</b></th>
-      <th><b>Collaboration</b></th>
+      <th><b>Collaborators</b></th>
     </tr>
   </thead>
   <tbody>
@@ -252,7 +252,7 @@
     </tr>
     <tr>
       <th><b>Responsibility</b></th>
-      <th><b>Collaboration</b></th>
+      <th><b>Collaborators</b></th>
     </tr>
   </thead>
   <tbody>
@@ -275,7 +275,7 @@
     </tr>
     <tr>
       <th><b>Responsibility</b></th>
-      <th><b>Collaboration</b></th>
+      <th><b>Collaborators</b></th>
     </tr>
   </thead>
   <tbody>
