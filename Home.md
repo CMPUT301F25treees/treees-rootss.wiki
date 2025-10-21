@@ -16,3 +16,6 @@
 
 ## Meeting Minutes
 [View Meeting Minutes](https://github.com/CMPUT301F25treees/treees-rootss/wiki/Reading-Minutes)  
+
+## UI Mockup and Storyboard
+[View UI Mockup and Storyboard](https://github.com/CMPUT301F25treees/treees-rootss/wiki/UI-Mockup-and-Storyboard)
