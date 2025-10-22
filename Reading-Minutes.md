@@ -94,3 +94,25 @@ What we planned moving forward:
 We got on a call together to finish up the CRC cards, storyboard, and mockup. The CRC cards were updated to the github, along with the storyboard and the mockup. For CRC cards we discuss adding additional classes to represent each fragment (as seen in our labs), this was implemented. The storyboard and mockup were made from taking from the raw drawing scheme made earlier. Everything for project part 2 is not completed.
 
 This marks the end of the preparation of the project/app, and from this we will be going into developing the actual app; taking the preparation documents and creating code to represent it.
+
+***
+
+## October 21
+
+We showed Project Part 2 to Harshit
+An ordinary user can be an organizer, merge the two - fix this.
+Only when you organize an event do you have access to those organizer features
+Maybe have an organizer dashboard which will display something like "Create your first event" if the user has no events
+There is no mention of which user story is which screen for the storyboard - add that
+User stories needs to be in Project Backlog get rid of Issues, we should use the project board - need to fix that 
+
+For Part 3 
+we need documentation - each file needs javadocs
+intent testing: if i create a post does it actually create a post (if the backend updates - data changed) and ui testing
+UML diagram - first thing we should do since it sucks dick
+We will probably need to update the board throughout this process if our ui changes/app changed - CRC cards aswell may also be updated. Classes may be added to CRC
+Write good github commit messages - descriptive
+Have regular team meetings
+Get our android project setup, initial screens setup and firebase setup
+If you are working on an issue assign it to someone on the project Backlog and then mark as in assigned/ in progress/complete
+Make use of branches but close branches when finished 
