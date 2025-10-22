@@ -5,5 +5,6 @@ UI Mockup for Dodo Lottery: [UI Mockup.pdf](https://github.com/user-attachments/
 ***
 ## Storyboard
 
-Storyboard for Dodo Lottery: [Storyboard.pdf](https://github.com/userattachments/files/23044608/Storyboard.pdf)
+Storyboard for Dodo Lottery: 
 
+[Storyboard.pdf](https://github.com/user-attachments/files/23046967/Storyboard.pdf)
