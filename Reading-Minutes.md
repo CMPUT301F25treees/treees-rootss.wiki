@@ -109,7 +109,7 @@ User stories needs to be in Project Backlog get rid of Issues, we should use the
 For Part 3 
 we need documentation - each file needs javadocs
 intent testing: if i create a post does it actually create a post (if the backend updates - data changed) and ui testing
-UML diagram - first thing we should do since it sucks dick
+UML diagram - First thing we should do since it will be the hardest.
 We will probably need to update the board throughout this process if our ui changes/app changed - CRC cards aswell may also be updated. Classes may be added to CRC
 Write good github commit messages - descriptive
 Have regular team meetings
