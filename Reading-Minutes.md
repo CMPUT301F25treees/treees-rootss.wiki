@@ -116,3 +116,18 @@ Have regular team meetings
 Get our android project setup, initial screens setup and firebase setup
 If you are working on an issue assign it to someone on the project Backlog and then mark as in assigned/ in progress/complete
 Make use of branches but close branches when finished 
+
+***
+
+## October 28
+
+We discussed with Harshit about Project Part 2 and the marks for it. 
+Not much to discuss as we had midterms to focus on.
+We are going to work on XML first and then start with backend logic and then come back and improve the XML. 
+Project Part 3 needs both backend logic and minimual UI. Functionality needs to be done.
+
+We should maybe change storyboard so it shows priority on the user stories.
+Add end date too for each user story.
+
+For priority make a label for P3 (Part 3) and P4 (Part 4)
+Estimate is story points, size of risk level
