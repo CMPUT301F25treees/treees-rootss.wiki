@@ -1,4 +1,4 @@
-## 7th October
+## October 7
 
 We were introduced to our project manager (Harshit). He cleared up the project requirments, and what we are expected to do. A recommendation he gave us is to add a unique twist that will set us apart from other projects, with the intent to lighten up our final presentation (don't wanna be like every other app). The twist shouldn't be a large feature, something like a UI change would be plenty. We were advised to keep our deliverables managable, as not meeting them will hinder our grade (don't bite off more than we can chew). Told us that we had to make CRC cards down the road, not a main focus for the next meeting.
 
@@ -10,7 +10,7 @@ Deliverables for next meeting:
  - UI mockup (design of our app)
 
 ***
-## 11 October
+## October 11
 We had a discord call meeting to discuss the UI design for the lottery app. Here are the general ideas that we came up with in terms of UI functionality:
 - Popup box appears when an event is clicked (eg in image 2) where a brief dialouge box appears displaying info for the event -> button on the popup to redirect to the signup page (full page with event details + back button (redirect back to the events screen)
 - Need a login/signup with user auth (possible OAuth0) screen tied to the landing page
