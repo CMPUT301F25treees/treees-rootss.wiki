@@ -131,3 +131,8 @@ Add end date too for each user story.
 
 For priority make a label for P3 (Part 3) and P4 (Part 4)
 Estimate is story points, size of risk level
+
+
+## November 2
+
+The group met up on discord to discuss how far everyone's progress was coming along. A README was added, and CRC cards were updated per Harshit's feedback on Canvas. Any issues that some group members were facing were solved by the help of the others to continue building the app smoothly.
