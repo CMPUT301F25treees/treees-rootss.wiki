@@ -139,3 +139,7 @@ Estimate is story points, size of risk level
 The group met up on discord to discuss how far everyone's progress was coming along. A README was added, and CRC cards were updated per Harshit's feedback on Canvas. Any issues some group members were facing were resolved with the help of others, allowing the group to continue building the app smoothly.
 
 ***
+
+## November 4
+
+We showed the current state of the project to Harshit. Make sure we write javadocs for every method/class. CRC cards need to have all classes - even classes that aren't implemented but we plan to implement. Ex. Event can be split into Event + Event Manager; Event manager stores all events and who is in what event. Commit more smaller contributions.
