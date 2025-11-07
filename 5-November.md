@@ -1,1 +1,0 @@
-Team met up on Discord to discuss everyone's progress. Double checked each Issue that has not been solved and assigned it to each member. Furthermore, UML, Javadocs etc. were also discussed.
