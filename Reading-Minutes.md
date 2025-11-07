@@ -151,3 +151,6 @@ Team met up on Discord to discuss everyone's progress. Double checked each Issue
 ## November 6
 
 Team met up on Discord to discuss everyone's progress. Talked about any last-minute issues and also testing. Assigned tasks to each member to ensure that all submission requirements are fulfilled.
+
+## November 7
+The team met up in person to discuss the state of the project and what tasks are remaining. We then worked individually, to finish the remaining problems. We worked on the UML diagram, and implemented tests.
