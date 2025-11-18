@@ -144,13 +144,24 @@ The group met up on discord to discuss how far everyone's progress was coming al
 
 We showed the current state of the project to Harshit. Make sure we write javadocs for every method/class. CRC cards need to have all classes - even classes that aren't implemented but we plan to implement. Ex. Event can be split into Event + Event Manager; Event manager stores all events and who is in what event. Commit more smaller contributions.
 
+***
+
 ## November 5
 
 Team met up on Discord to discuss everyone's progress. Double checked each Issue that has not been solved and assigned it to each member. Furthermore, UML, Javadocs etc. were also discussed. Had issues with Firebase Storage, the team decided to use Cloudinary for image storage.
+
+***
 
 ## November 6
 
 Team met up on Discord to discuss everyone's progress. Talked about any last-minute issues and also testing. Assigned tasks to each member to ensure that all submission requirements are fulfilled.
 
+***
+
 ## November 7
 The team met up in person to discuss the state of the project and what tasks are remaining. We then worked individually, to finish the remaining problems. We worked on the UML diagram, and implemented tests.
+
+***
+
+## November 14
+We had a team meeting over discord to discuss our plans moving forward. We assigned someone to fix up the UML and had everyone else assign themselves the remaining user stories. We have set a tentative goal to have the remaining user stories completed by next weekend. This will give us another week to fix up the UI to match out plans and find any other bugs.
