@@ -9,6 +9,8 @@ Deliverables for next meeting:
  - Break down the user stories into a backlog of product requirments
  - UI mockup (design of our app)
 
+Group Members Present: Everyone
+
 ***
 ## October 11
 We had a discord call meeting to discuss the UI design for the lottery app. Here are the general ideas that we came up with in terms of UI functionality:
@@ -40,6 +42,8 @@ Home Screen:
 Bottom Toolbar is persistent across views:
 - Disappear when scrolling (Tentative)
 
+Group Members Present: Everyone
+
 ***
 ## October 13
 
@@ -62,6 +66,8 @@ Additional Notes:
 - Discuss the privileges that admin and organizers have
 - We went over the scenarios and added the functionality for the stories
 
+Group Members Present: Everyone
+
 ***
 ## October 14
 
@@ -77,6 +83,8 @@ Admin doesn't need to have user functions -> it doesn't make sense for it to (th
 Possibly do lottery maps IRL -> it shows you what event is going on as pins on a map
 QR Code scanner should be within the app not a redirection to a seperate app.
 
+Group Members Present: Everyone
+
 ***
 ## October 19
 
@@ -88,12 +96,16 @@ What we planned moving forward:
 - Have one person work on the UI mockup
 - Have one-two people working on the Storyboard
 
+Group Members Present: Everyone
+
 ***
 ## October 20
 
 We got on a call together to finish up the CRC cards, storyboard, and mockup. The CRC cards were updated to the github, along with the storyboard and the mockup. For CRC cards we discuss adding additional classes to represent each fragment (as seen in our labs), this was implemented. The storyboard and mockup were made from taking from the raw drawing scheme made earlier. Everything for project part 2 is not completed.
 
 This marks the end of the preparation of the project/app, and from this we will be going into developing the actual app; taking the preparation documents and creating code to represent it.
+
+Group Members Present: Everyone
 
 ***
 
@@ -117,6 +129,8 @@ Get our android project setup, initial screens setup and firebase setup
 If you are working on an issue assign it to someone on the project Backlog and then mark as in assigned/ in progress/complete
 Make use of branches but close branches when finished 
 
+Group Members Present: Everyone
+
 ***
 
 ## October 28
@@ -132,11 +146,15 @@ Add end date too for each user story.
 For priority make a label for P3 (Part 3) and P4 (Part 4)
 Estimate is story points, size of risk level
 
+Group Members Present: Everyone
+
 ***
 
 ## November 2
 
 The group met up on discord to discuss how far everyone's progress was coming along. A README was added, and CRC cards were updated per Harshit's feedback on Canvas. Any issues some group members were facing were resolved with the help of others, allowing the group to continue building the app smoothly.
+
+Group Members Present: Everyone
 
 ***
 
@@ -144,11 +162,15 @@ The group met up on discord to discuss how far everyone's progress was coming al
 
 We showed the current state of the project to Harshit. Make sure we write javadocs for every method/class. CRC cards need to have all classes - even classes that aren't implemented but we plan to implement. Ex. Event can be split into Event + Event Manager; Event manager stores all events and who is in what event. Commit more smaller contributions.
 
+Group Members Present: Everyone
+
 ***
 
 ## November 5
 
 Team met up on Discord to discuss everyone's progress. Double checked each Issue that has not been solved and assigned it to each member. Furthermore, UML, Javadocs etc. were also discussed. Had issues with Firebase Storage, the team decided to use Cloudinary for image storage.
+
+Group Members Present: Everyone
 
 ***
 
@@ -156,12 +178,36 @@ Team met up on Discord to discuss everyone's progress. Double checked each Issue
 
 Team met up on Discord to discuss everyone's progress. Talked about any last-minute issues and also testing. Assigned tasks to each member to ensure that all submission requirements are fulfilled.
 
+Group Members Present: Everyone
+
 ***
 
 ## November 7
 The team met up in person to discuss the state of the project and what tasks are remaining. We then worked individually, to finish the remaining problems. We worked on the UML diagram, and implemented tests.
 
+Group Members Present: Everyone
+
 ***
 
 ## November 14
 We had a team meeting over discord to discuss our plans moving forward. We assigned someone to fix up the UML and had everyone else assign themselves the remaining user stories. We have set a tentative goal to have the remaining user stories completed by next weekend. This will give us another week to fix up the UI to match out plans and find any other bugs.
+
+Group Members Present: Everyone
+
+***
+
+## November 18
+We had our demo meeting with our TA. After the demo we were given a few things to work on:
+- Fix the UML: Our UML was missing some key items
+- We needed to update a few User Stories
+- We had JavaDocs but we had not generated them
+- We need to add better testing
+
+Group Members Present: Everyone
+
+***
+
+## November 23
+We had a meeting to go over how much had been completed over the week. Then we discussed our plans moving forward. 
+
+Group Members Present: Everyone
