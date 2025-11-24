@@ -208,6 +208,9 @@ Group Members Present: Everyone
 ***
 
 ## November 23
-We had a meeting to go over how much had been completed over the week. Then we discussed our plans moving forward. 
+We had a meeting to go over how much had been completed over the week. Then we discussed our plans moving forward:
+ - Assigned the remaining User Stories
+ - Pointed out some bugs that we need to fix
+ - Made sure that everyone uses the project board when ironing out other issues
 
 Group Members Present: Everyone
