@@ -214,3 +214,26 @@ We had a meeting to go over how much had been completed over the week. Then we d
  - Made sure that everyone uses the project board when ironing out other issues
 
 Group Members Present: Everyone
+
+## November 25
+We had our meeting with Harshit to discuss our progress on Part 4. We talked about his feedback from part 3: fixing up the UML to be object oriented, fixing up the UML, adding testing. We also mini-demoed the app to him. We went over part 4 deliverables, and he reminded us about the feature to add - the rating system. We discussed the timeline as well. 
+
+Group Members Present: Everyone
+
+***
+## November 29
+We had a meeting to go over how much had been completed over the week - and what user stories/fixes are remaining. Then we discussed our plans moving forward:
+ - Assigned the remaining User Stories
+ - Pointed out some bugs that we need to fix
+ - Ensuring our testing is comprehensive
+ - Planning our special feature (rating system)
+We planned to have the app done entirely by November 30 so we could focus on CRC, and UML. 
+
+Group Members Present: Everyone
+
+## November 30
+We had a meeting to go over what is remaining. Then we discussed our plans moving forward:
+ - Finishing up the UML, CRC cards
+ - Testing our app, and figuring out what parts we should include in the demo
+
+Group Members Present: Everyone
