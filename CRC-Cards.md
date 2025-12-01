@@ -89,7 +89,7 @@
 <table>
   <thead>
     <tr>
-      <th colspan="2" align="center">Class: UserSession</th>
+      <th colspan="2" align="center">Class: ServiceLocator</th>
     </tr>
     <tr>
       <th><b>Responsibility</b></th>
@@ -169,7 +169,7 @@
 <table>
   <thead>
     <tr>
-      <th colspan="2" align="center">Class: EventRepository</th>
+      <th colspan="2" align="center">Class: EventRepository (Interface)</th>
     </tr>
     <tr>
       <th><b>Responsibility</b></th>
@@ -196,7 +196,7 @@
 <table>
   <thead>
     <tr>
-      <th colspan="2" align="center">Class: UserRepository</th>
+      <th colspan="2" align="center">Class: UserRepository (Interface)</th>
     </tr>
     <tr>
       <th><b>Responsibility</b></th>
@@ -252,7 +252,7 @@
 <table>
   <thead>
     <tr>
-      <th colspan="2" align="center">Class: ImageRepository</th>
+      <th colspan="2" align="center">Class: AdminHomeController</th>
     </tr>
     <tr>
       <th><b>Responsibility</b></th>
@@ -281,7 +281,7 @@
 <table>
   <thead>
     <tr>
-      <th colspan="2" align="center">Class: ImageRepository</th>
+      <th colspan="2" align="center">Class: AdminHomeView</th>
     </tr>
     <tr>
       <th><b>Responsibility</b></th>
@@ -307,7 +307,7 @@
 <table>
   <thead>
     <tr>
-      <th colspan="2" align="center">Class: ImageRepository</th>
+      <th colspan="2" align="center">Class: OHomeController</th>
     </tr>
     <tr>
       <th><b>Responsibility</b></th>
@@ -336,7 +336,7 @@
 <table>
   <thead>
     <tr>
-      <th colspan="2" align="center">Class: ImageRepository</th>
+      <th colspan="2" align="center">Class: OHomeView</th>
     </tr>
     <tr>
       <th><b>Responsibility</b></th>
@@ -361,7 +361,7 @@
 <table>
   <thead>
     <tr>
-      <th colspan="2" align="center">Class: ImageRepository</th>
+      <th colspan="2" align="center">Class: UHomeController</th>
     </tr>
     <tr>
       <th><b>Responsibility</b></th>
@@ -390,7 +390,7 @@
 <table>
   <thead>
     <tr>
-      <th colspan="2" align="center">Class: ImageRepository</th>
+      <th colspan="2" align="center">Class: UHomeView (Interface)</th>
     </tr>
     <tr>
       <th><b>Responsibility</b></th>
