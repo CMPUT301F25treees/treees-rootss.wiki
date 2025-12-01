@@ -19,3 +19,6 @@
 
 ## UI Mockup and Storyboard
 [View UI Mockup and Storyboard](https://github.com/CMPUT301F25treees/treees-rootss/wiki/UI-Mockup-and-Storyboard)
+
+## UML Diagram
+[View UML Diagram](https://github.com/CMPUT301F25treees/treees-rootss/wiki/UML-Object%E2%80%90Oriented-Diagram)
