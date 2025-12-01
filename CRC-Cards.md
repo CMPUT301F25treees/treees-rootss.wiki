@@ -1,4 +1,5 @@
-Models
+Data Models (POJOs)
+  Plain Objects that hold data. They are used by Controllers and Repositories but do not have collaborators.
 
   <table>
     <thead>
@@ -15,10 +16,10 @@ Models
         <td>
            - Store user profile data (uid, email, username, role)<br>
            - Store account metadata (createdAt, rating)<br>
-           - Check if user is an admin
+           - Helper to check if user is Admin
         </td>
         <td>
-          <i>None (Data Transfer Object)</i>
+          <i>None</i>
         </td>
       </tr>
     </tbody>
@@ -37,13 +38,13 @@ Models
     <tbody>
       <tr>
         <td>
-           - Store all event details (title, description, price, capacity)<br>
+           - Store event details (title, description, price, capacity)<br>
            - Store timing (start, end, selection dates)<br>
-           - Store specialized data (geolocation requirement, QR data, poster URL)<br>
+           - Store specialized data (geo requirement, QR data, poster URL)<br>
            - Manage waiting list and organizer ID
         </td>
         <td>
-          <i>None (Data Transfer Object)</i>
+          <i>None</i>
         </td>
       </tr>
     </tbody>
@@ -66,7 +67,7 @@ Models
            - Link location to a specific user UID
         </td>
         <td>
-          <i>None (Data Transfer Object)</i>
+          <i>None</i>
         </td>
       </tr>
     </tbody>
@@ -89,7 +90,7 @@ Models
            - Maintain distinct lists: all, invited, cancelled, waiting, final
         </td>
         <td>
-          <i>None (Data Transfer Object)</i>
+          <i>None</i>
         </td>
       </tr>
     </tbody>
@@ -97,7 +98,7 @@ Models
 
   ---
 
-  Core & Services
+  Core & Authentication
 
   <table>
     <thead>
@@ -154,6 +155,30 @@ Models
   <table>
     <thead>
       <tr>
+        <th colspan="2" align="center">Class: DeviceLoginStore</th>
+      </tr>
+      <tr>
+        <th><b>Responsibility</b></th>
+        <th><b>Collaborators</b></th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>
+           - Persist the last signed-in user to local <code>SharedPreferences</code><br>
+           - Retrieve user credentials for auto-login<br>
+           - Clear storage on logout
+        </td>
+        <td>
+           - SharedPreferences (Android)
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <table>
+    <thead>
+      <tr>
         <th colspan="2" align="center">Class: ServiceLocator</th>
       </tr>
       <tr>
@@ -168,8 +193,7 @@ Models
            - Lazily initializes and provides the <code>EventRepository</code>
         </td>
         <td>
-           - EventRepository<br>
-           - FirebaseEventRepository
+           - EventRepository
         </td>
       </tr>
     </tbody>
@@ -217,7 +241,8 @@ Models
       <tr>
         <td>
            - Define contract for destructive user operations<br>
-           - Delete user documents, auth records, and associated events
+           - Delete user documents, auth records, and associated events<br>
+           - Submit and fetch organizer ratings
         </td>
         <td>
            - FirebaseUser<br>
@@ -257,6 +282,57 @@ Models
   <table>
     <thead>
       <tr>
+        <th colspan="2" align="center">Class: ProfileController</th>
+      </tr>
+      <tr>
+        <th><b>Responsibility</b></th>
+        <th><b>Collaborators</b></th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>
+           - Manage User Profile screen logic<br>
+           - Handle profile updates (Name, Email, Phone)<br>
+           - Manage sensitive operations (Re-authentication for email change)
+        </td>
+        <td>
+           - ProfileView<br>
+           - ProfileModel<br>
+           - FirebaseAuth
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <table>
+    <thead>
+      <tr>
+        <th colspan="2" align="center">Class: RatingController</th>
+      </tr>
+      <tr>
+        <th><b>Responsibility</b></th>
+        <th><b>Collaborators</b></th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>
+           - Bridge between UI and Repository for ratings<br>
+           - Submit new ratings for organizers<br>
+           - Fetch aggregated ratings for display
+        </td>
+        <td>
+           - FirebaseUserRepository<br>
+           - FirebaseFirestore
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <table>
+    <thead>
+      <tr>
         <th colspan="2" align="center">Class: AdminHomeController</th>
       </tr>
       <tr>
@@ -267,15 +343,40 @@ Models
     <tbody>
       <tr>
         <td>
-           - Manage state for the Admin Dashboard<br>
+           - Manage state for the Admin Event Dashboard<br>
            - Fetch all events from Firestore<br>
-           - Filter events based on search query and mode (Events vs. Images)<br>
-           - Pass filtered data to the View
+           - Filter events based on search query and mode (Events vs. Images)
         </td>
         <td>
            - AdminHomeView<br>
            - FirebaseFirestore<br>
            - UserEvent
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <table>
+    <thead>
+      <tr>
+        <th colspan="2" align="center">Class: AdminUsersController</th>
+      </tr>
+      <tr>
+        <th><b>Responsibility</b></th>
+        <th><b>Collaborators</b></th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>
+           - Manage state for the Admin "Browse Profiles" screen<br>
+           - Fetch list of all users<br>
+           - Handle "Demote Organizer" actions<br>
+           - Filter users by role or search query
+        </td>
+        <td>
+           - AdminUsersView<br>
+           - FirebaseFirestore
         </td>
       </tr>
     </tbody>
