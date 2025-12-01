@@ -1,5 +1,4 @@
-Data Models 
-  Plain Objects that hold data. They are used by Controllers and Repositories but do not have collaborators.
+ Data Models
 
   <table>
     <thead>
@@ -14,9 +13,9 @@ Data Models
     <tbody>
       <tr>
         <td>
-           - Store user profile data (uid, email, username, role)<br>
-           - Store account metadata (createdAt, rating)<br>
-           - Helper to check if user is Admin
+            - Store user profile data (uid, email, username, role)<br>
+            - Store account metadata (createdAt, rating)<br>
+            - Helper to check if user is Admin
         </td>
         <td>
           <i>None</i>
@@ -38,10 +37,10 @@ Data Models
     <tbody>
       <tr>
         <td>
-           - Store event details (title, description, price, capacity)<br>
-           - Store timing (start, end, selection dates)<br>
-           - Store specialized data (geo requirement, QR data, poster URL)<br>
-           - Manage waiting list and organizer ID
+            - Store event details (title, description, price, capacity)<br>
+            - Store timing (start, end, selection dates)<br>
+            - Store specialized data (geo requirement, QR data, poster URL)<br>
+            - Manage waiting list and organizer ID
         </td>
         <td>
           <i>None</i>
@@ -63,8 +62,8 @@ Data Models
     <tbody>
       <tr>
         <td>
-           - Store a single entrant's geolocation (latitude, longitude)<br>
-           - Link location to a specific user UID
+            - Store a single entrant's geolocation (latitude, longitude)<br>
+            - Link location to a specific user UID
         </td>
         <td>
           <i>None</i>
@@ -86,8 +85,8 @@ Data Models
     <tbody>
       <tr>
         <td>
-           - Store the state of all users for a specific lottery/event<br>
-           - Maintain distinct lists: all, invited, cancelled, waiting, final
+            - Store the state of all users for a specific lottery/event<br>
+            - Maintain distinct lists: all, invited, cancelled, waiting, final
         </td>
         <td>
           <i>None</i>
@@ -113,12 +112,12 @@ Data Models
     <tbody>
       <tr>
         <td>
-           - Singleton that holds the currently logged-in <code>User</code> object<br>
-           - Provide global access to current user context<br>
-           - Handle session clearing (logout)
+            - Singleton that holds the currently logged-in <code>User</code> object<br>
+            - Provide global access to current user context<br>
+            - Handle session clearing (logout)
         </td>
         <td>
-           - User
+            - User
         </td>
       </tr>
     </tbody>
@@ -137,16 +136,16 @@ Data Models
     <tbody>
       <tr>
         <td>
-           - Handle login with Email/Password<br>
-           - Manage auto-login via <code>DeviceLoginStore</code><br>
-           - Verify user existence and roles in Firestore<br>
-           - Update <code>UserSession</code> upon success
+            - Handle login with Email/Password<br>
+            - Manage auto-login via <code>DeviceLoginStore</code><br>
+            - Verify user existence and roles in Firestore<br>
+            - Update <code>UserSession</code> upon success
         </td>
         <td>
-           - UserSession<br>
-           - DeviceLoginStore<br>
-           - FirebaseAuth<br>
-           - FirebaseFirestore
+            - UserSession<br>
+            - DeviceLoginStore<br>
+            - FirebaseAuth<br>
+            - FirebaseFirestore
         </td>
       </tr>
     </tbody>
@@ -165,12 +164,12 @@ Data Models
     <tbody>
       <tr>
         <td>
-           - Persist the last signed-in user to local <code>SharedPreferences</code><br>
-           - Retrieve user credentials for auto-login<br>
-           - Clear storage on logout
+            - Persist the last signed-in user to local <code>SharedPreferences</code><br>
+            - Retrieve user credentials for auto-login<br>
+            - Clear storage on logout
         </td>
         <td>
-           - SharedPreferences (Android)
+            - SharedPreferences (Android)
         </td>
       </tr>
     </tbody>
@@ -189,11 +188,11 @@ Data Models
     <tbody>
       <tr>
         <td>
-           - Registry for global service instances<br>
-           - Lazily initializes and provides the <code>EventRepository</code>
+            - Registry for global service instances<br>
+            - Lazily initializes and provides the <code>EventRepository</code>
         </td>
         <td>
-           - EventRepository
+            - EventRepository
         </td>
       </tr>
     </tbody>
@@ -216,12 +215,12 @@ Data Models
     <tbody>
       <tr>
         <td>
-           - Define contract for creating, updating, and fetching events<br>
-           - Abstract the underlying data source (Firebase) from the UI
+            - Define contract for creating, updating, and fetching events<br>
+            - Abstract the underlying data source (Firebase) from the UI
         </td>
         <td>
-           - UserEvent<br>
-           - FirebaseEventRepository (Implementation)
+            - UserEvent<br>
+            - FirebaseEventRepository (Implementation)
         </td>
       </tr>
     </tbody>
@@ -240,13 +239,14 @@ Data Models
     <tbody>
       <tr>
         <td>
-           - Define contract for destructive user operations<br>
-           - Delete user documents, auth records, and associated events<br>
-           - Submit and fetch organizer ratings
+            - Define contract for destructive user operations<br>
+            - Delete user documents from Firestore<br>
+            - Delete events created by a user<br>
+            - Delete Firebase Auth records
         </td>
         <td>
-           - FirebaseUser<br>
-           - FirebaseUserRepository (Implementation)
+            - FirebaseUser<br>
+            - FirebaseUserRepository (Implementation)
         </td>
       </tr>
     </tbody>
@@ -265,11 +265,91 @@ Data Models
     <tbody>
       <tr>
         <td>
-           - Upload image URIs to Cloudinary<br>
-           - Return secure URLs via callbacks
+            - Upload image URIs to Cloudinary<br>
+            - Return secure URLs via callbacks
         </td>
         <td>
-           - Cloudinary MediaManager
+            - Cloudinary MediaManager
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  ---
+
+  Feature Models
+
+  <table>
+    <thead>
+      <tr>
+        <th colspan="2" align="center">Class: ProfileModel</th>
+      </tr>
+      <tr>
+        <th><b>Responsibility</b></th>
+        <th><b>Collaborators</b></th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>
+            - Fetch user profile data from Firestore<br>
+            - Update user profile fields (Name, Phone)<br>
+            - Handle sensitive email updates with verification<br>
+            - Re-authenticate user credentials
+        </td>
+        <td>
+            - FirebaseFirestore<br>
+            - FirebaseAuth<br>
+            - FirebaseUser
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <table>
+    <thead>
+      <tr>
+        <th colspan="2" align="center">Class: OHomeModel</th>
+      </tr>
+      <tr>
+        <th><b>Responsibility</b></th>
+        <th><b>Collaborators</b></th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>
+            - Store the list of events owned by the organizer<br>
+            - Manage active filter state (Upcoming vs. Past)<br>
+            - Filter events based on the current date
+        </td>
+        <td>
+            - UserEvent
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <table>
+    <thead>
+      <tr>
+        <th colspan="2" align="center">Class: UHomeModel</th>
+      </tr>
+      <tr>
+        <th><b>Responsibility</b></th>
+        <th><b>Collaborators</b></th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>
+            - Store the list of all available events<br>
+            - Manage Interest filters (tags)<br>
+            - Manage Availability Range filters (start/end dates)<br>
+            - Filter events by theme and date overlap
+        </td>
+        <td>
+            - UserEvent
         </td>
       </tr>
     </tbody>
@@ -292,14 +372,14 @@ Data Models
     <tbody>
       <tr>
         <td>
-           - Manage User Profile screen logic<br>
-           - Handle profile updates (Name, Email, Phone)<br>
-           - Manage sensitive operations (Re-authentication for email change)
+            - Manage User Profile screen logic<br>
+            - Validate input (Name, Email)<br>
+            - Coordinate profile updates between View and Model
         </td>
         <td>
-           - ProfileView<br>
-           - ProfileModel<br>
-           - FirebaseAuth
+            - ProfileView<br>
+            - ProfileModel<br>
+            - FirebaseAuth
         </td>
       </tr>
     </tbody>
@@ -318,13 +398,13 @@ Data Models
     <tbody>
       <tr>
         <td>
-           - Bridge between UI and Repository for ratings<br>
-           - Submit new ratings for organizers<br>
-           - Fetch aggregated ratings for display
+            - Submit new ratings for organizers<br>
+            - Fetch aggregated ratings for display<br>
+            - <i>(Note: Uses concrete repository implementation for rating support)</i>
         </td>
         <td>
-           - FirebaseUserRepository<br>
-           - FirebaseFirestore
+            - FirebaseUserRepository (Concrete)<br>
+            - FirebaseFirestore
         </td>
       </tr>
     </tbody>
@@ -343,14 +423,14 @@ Data Models
     <tbody>
       <tr>
         <td>
-           - Manage state for the Admin Event Dashboard<br>
-           - Fetch all events from Firestore<br>
-           - Filter events based on search query and mode (Events vs. Images)
+            - Manage state for the Admin Event Dashboard<br>
+            - Fetch all events from Firestore<br>
+            - Filter events based on search query and mode (Events vs. Images)
         </td>
         <td>
-           - AdminHomeView<br>
-           - FirebaseFirestore<br>
-           - UserEvent
+            - AdminHomeView<br>
+            - FirebaseFirestore<br>
+            - UserEvent
         </td>
       </tr>
     </tbody>
@@ -369,14 +449,14 @@ Data Models
     <tbody>
       <tr>
         <td>
-           - Manage state for the Admin "Browse Profiles" screen<br>
-           - Fetch list of all users<br>
-           - Handle "Demote Organizer" actions<br>
-           - Filter users by role or search query
+            - Manage state for the Admin "Browse Profiles" screen<br>
+            - Fetch list of all users<br>
+            - Handle "Demote Organizer" actions<br>
+            - Filter users by role or search query
         </td>
         <td>
-           - AdminUsersView<br>
-           - FirebaseFirestore
+            - AdminUsersView<br>
+            - FirebaseFirestore
         </td>
       </tr>
     </tbody>
@@ -395,16 +475,16 @@ Data Models
     <tbody>
       <tr>
         <td>
-           - Manage state for the Organizer Dashboard<br>
-           - Fetch events specifically created by the current user<br>
-           - Filter events (Upcoming vs. Past)<br>
-           - Handle search input
+            - Manage state for the Organizer Dashboard<br>
+            - Fetch events created by the current user via Repository<br>
+            - Delegate filtering logic to OHomeModel<br>
+            - Handle search input
         </td>
         <td>
-           - OHomeView<br>
-           - OHomeModel<br>
-           - FirebaseEventRepository<br>
-           - FirebaseAuth
+            - OHomeView<br>
+            - OHomeModel<br>
+            - FirebaseEventRepository<br>
+            - FirebaseAuth
         </td>
       </tr>
     </tbody>
@@ -423,16 +503,16 @@ Data Models
     <tbody>
       <tr>
         <td>
-           - Manage state for the Entrant/Attendee Home screen<br>
-           - Fetch all events available to join<br>
-           - Apply complex filters: Interests and Availability Dates<br>
-           - Handle search input
+            - Manage state for the Entrant/Attendee Home screen<br>
+            - Fetch all events via Repository<br>
+            - Delegate complex filtering (Interests, Availability) to UHomeModel<br>
+            - Handle search input
         </td>
         <td>
-           - UHomeView<br>
-           - UHomeModel<br>
-           - FirebaseEventRepository<br>
-           - FirebaseAuth
+            - UHomeView<br>
+            - UHomeModel<br>
+            - FirebaseEventRepository<br>
+            - FirebaseAuth
         </td>
       </tr>
     </tbody>
