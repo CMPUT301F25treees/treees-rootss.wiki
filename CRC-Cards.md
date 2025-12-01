@@ -1,4 +1,4 @@
-Data Models (POJOs)
+Data Models 
   Plain Objects that hold data. They are used by Controllers and Repositories but do not have collaborators.
 
   <table>
