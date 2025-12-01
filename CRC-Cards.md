@@ -247,3 +247,166 @@
     </tr>
   </tbody>
 </table>
+
+## AdminHomeController
+<table>
+  <thead>
+    <tr>
+      <th colspan="2" align="center">Class: ImageRepository</th>
+    </tr>
+    <tr>
+      <th><b>Responsibility</b></th>
+      <th><b>Collaborators</b></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        - Orchestrates the Admin Home screen logic.
+        - Fetches all events from Firestore.
+        - Filters events based on mode (Events vs. Images) and search query.
+        - Transforms raw Firestore documents into UserEvent objects.
+      </td>
+      <td>
+        - AdminHomeView  
+        - FirebaseFirestore
+        - UserEvent   
+        - AdminHomeMode  
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+## AdminHomeView (Interface) 
+<table>
+  <thead>
+    <tr>
+      <th colspan="2" align="center">Class: ImageRepository</th>
+    </tr>
+    <tr>
+      <th><b>Responsibility</b></th>
+      <th><b>Collaborators</b></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        - Defines the UI contract for the Admin Home screen.
+        - Displays lists of events.
+        - Handles loading states and error messages.  
+      </td>
+      <td>
+        - UserEvent  
+        - AdminHomeMode  
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+## OHomeController 
+<table>
+  <thead>
+    <tr>
+      <th colspan="2" align="center">Class: ImageRepository</th>
+    </tr>
+    <tr>
+      <th><b>Responsibility</b></th>
+      <th><b>Collaborators</b></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        - Manages logic for the Organizer's Home screen.
+        - Fetches events created by the current organizer.
+        - Filters events (Upcoming vs. Past).
+        - Handles search queries for organizer events.
+      </td>
+      <td>
+        - OHomeView 
+        - OHomeModel 
+        - FirebaseEventRepository
+        - FirebaseAuth  
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+## OHomeView (Interface) 
+<table>
+  <thead>
+    <tr>
+      <th colspan="2" align="center">Class: ImageRepository</th>
+    </tr>
+    <tr>
+      <th><b>Responsibility</b></th>
+      <th><b>Collaborators</b></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        - Defines the UI contract for the Organizer Home screen.
+        - Displays the organizer's list of events. 
+        - Shows empty states and error messages. 
+      </td>
+      <td>
+        - UserEvent
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+## UHomeController  
+<table>
+  <thead>
+    <tr>
+      <th colspan="2" align="center">Class: ImageRepository</th>
+    </tr>
+    <tr>
+      <th><b>Responsibility</b></th>
+      <th><b>Collaborators</b></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        - Manages logic for the User (Attendee) Home screen.
+        - Fetches all available events. 
+        - Applies complex filters (Interests, Availability dates).
+        - Filters events based on display rules for attendees.
+      </td>
+      <td>
+        - UHomeView  
+        - UHomeModel 
+        - FirebaseEventRepository
+        - FirebaseAuth 
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+## UHomeView (Interface)
+<table>
+  <thead>
+    <tr>
+      <th colspan="2" align="center">Class: ImageRepository</th>
+    </tr>
+    <tr>
+      <th><b>Responsibility</b></th>
+      <th><b>Collaborators</b></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        - Defines the UI contract for the User Home screen. 
+        - Displays the list of events available for the user.
+        - Handles search and filter UI updates. 
+      </td>
+      <td>
+        - UserEvent
+      </td>
+    </tr>
+  </tbody>
+</table>
