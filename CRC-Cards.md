@@ -37,11 +37,35 @@
     <tbody>
       <tr>
         <td>
-             - <b>Primary Event Model</b> (located in <code>features/user</code>)<br>
+             - <b>Primary Event Model</b> (used in all main features)<br>
              - Store event details (title, description, price, capacity)<br>
              - Store timing (start, end, selection dates)<br>
              - Store specialized data (geo requirement, QR data, poster URL)<br>
              - Manage waiting list and organizer ID
+        </td>
+        <td>
+          <i>None</i>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <table>
+    <thead>
+      <tr>
+        <th colspan="2" align="center">Class: Event</th>
+      </tr>
+      <tr>
+        <th><b>Responsibility</b></th>
+        <th><b>Collaborators</b></th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>
+             - <b>Alternative/Legacy Event Model</b> (located in <code>data/model</code>)<br>
+             - Defines event structure for specific repository interfaces or legacy components<br>
+             - Parallel structure to <code>UserEvent</code>
         </td>
         <td>
           <i>None</i>
@@ -88,6 +112,52 @@
         <td>
              - Store the state of all users for a specific lottery/event<br>
              - Maintain distinct lists: all, invited, cancelled, waiting, final
+        </td>
+        <td>
+          <i>None</i>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <table>
+    <thead>
+      <tr>
+        <th colspan="2" align="center">Class: UNotiItem</th>
+      </tr>
+      <tr>
+        <th><b>Responsibility</b></th>
+        <th><b>Collaborators</b></th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>
+             - Model for a single user notification (e.g., lottery win, invite)<br>
+             - Store message content, sender, event ID, status, and timestamp
+        </td>
+        <td>
+          <i>None</i>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <table>
+    <thead>
+      <tr>
+        <th colspan="2" align="center">Class: UPastEventItem</th>
+      </tr>
+      <tr>
+        <th><b>Responsibility</b></th>
+        <th><b>Collaborators</b></th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>
+             - Model for displaying a summarized past event<br>
+             - Store title, price, date, and status
         </td>
         <td>
           <i>None</i>
@@ -203,6 +273,29 @@
   <table>
     <thead>
       <tr>
+        <th colspan="2" align="center">Class: ImageUtils</th>
+      </tr>
+      <tr>
+        <th><b>Responsibility</b></th>
+        <th><b>Collaborators</b></th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>
+             - Generate default poster URIs from app resources<br>
+             - Handle temporary file creation for images
+        </td>
+        <td>
+             - Context
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <table>
+    <thead>
+      <tr>
         <th colspan="2" align="center">Class: ServiceLocator</th>
       </tr>
       <tr>
@@ -245,6 +338,7 @@
         </td>
         <td>
              - UserEvent<br>
+             - Event<br>
              - FirebaseEventRepository (Implementation)
         </td>
       </tr>
@@ -452,7 +546,6 @@
         <td>
              - Submit new ratings for organizers<br>
              - Fetch aggregated ratings for display<br>
-             - <i>(Note: Uses concrete repository implementation for rating support)</i>
         </td>
         <td>
              - FirebaseUserRepository (Concrete)<br>
