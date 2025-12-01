@@ -165,7 +165,7 @@
   </tbody>
 </table>
 
-## EventRepository
+## EventRepository (Interface)
 <table>
   <thead>
     <tr>
@@ -192,7 +192,7 @@
   </tbody>
 </table>
 
-## UserRepository
+## UserRepository (Interface)
 <table>
   <thead>
     <tr>
