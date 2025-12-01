@@ -85,6 +85,32 @@
   </tbody>
 </table>
 
+## ServiceLocator
+<table>
+  <thead>
+    <tr>
+      <th colspan="2" align="center">Class: UserSession</th>
+    </tr>
+    <tr>
+      <th><b>Responsibility</b></th>
+      <th><b>Collaborators</b></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        - Provides a central registry for service instances.
+        - Returns the singleton instance of EventRepository (and potentially others)
+      </td>
+      <td>
+        - FirebaseEventRepository
+        - EventRepository  
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+
 ## EntrantLocation
 <table>
   <thead>
